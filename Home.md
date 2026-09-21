@@ -1,2 +1,2 @@
 Welcome to the Fanrepo wiki!
-introduction
+An amazing introduction.
